@@ -1,4 +1,26 @@
 {
+    "ICLR 2027": [
+        {
+            "title": "Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models",
+            "authors": [
+                {"name": "Junfei Wu"},
+                {"name": "Qiuyue Wang"},
+                {"name": "Xuhong Huang"},
+                {"name": "Qihang Peng"},
+                {"name": "Mingsheng Li"},
+                {"name": "Jian Guan"},
+                {"name": "Qiang Liu"},
+                {"name": "Shu Wu"},
+                {"name": "Liang Wang"},
+                {"name": "Shuai Bai"},
+                {"name": "Tieniu Tan"}
+            ],
+            "year": 2027,
+            "paper": "https://arxiv.org/abs/2611.02026",
+            "code": "Hyperwjf/ReconSpatial",
+            "site": "https://hyperwjf.github.io/ReconSpatial/"
+        }
+    ],
     "Technical Report": [
         {
             "title": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
