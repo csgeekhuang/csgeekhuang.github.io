@@ -1,7 +1,7 @@
 {
     "News": [
         {
-            "title": "Our paper on <a href='https://arxiv.org/abs/2611.02026'>ReconSpatial</a> has been accepted to ICLR 2027.",
+            "title": "Our paper on ReconSpatial has been accepted to ICLR 2027.",
             "date": "2026-12"
         },
         {
@@ -46,10 +46,6 @@
         }
     ],
     "Internships": [
-        {
-            "title": "<a href='https://xlang.ai/'>XLANG</a>, Hong Kong, China",
-            "date": "2025.09 - 2026.01"
-        },
         {
             "title": "<a href='https://mmlab.ie.cuhk.edu.hk/index_cn.html'>CUHK MMLab</a>, Hong Kong, China",
             "date": "2025.01 - 2025.09"
