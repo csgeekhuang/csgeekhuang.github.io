@@ -20,6 +20,7 @@
   {% if pub.note %}
   <br /><span style="opacity: 0.6;">{{ pub.note | safe }}</span>
   {% endif %}
+  {% if pub.venue or pub.award %}
   <br />
     {% if pub.venue_link and pub.venue %}
     &bull;
@@ -32,50 +33,56 @@
     {% if pub.award %}
     &bull; <span style="color:red;">{{ pub.award }}</span>
     {% endif %}
-  </span>
-  <br />
-  <span style="display: flex; align-items: center; gap: 0.25em;">
+  {% endif %}
+  <div class="publication-links">
     {% if not pub.paper and not pub.code and not pub.site and not pub.video %}
     <i>Paper details coming soon</i>
     {% endif %}
     {% if pub.code %}
-    <a style="margin-top: 0.5em" href="http://github.com/{{ pub.code }}">
-      <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/{{ pub.code }}?label=" />
+    <a href="https://github.com/{{ pub.code }}" title="View {{ pub.code }} on GitHub">
+      <i class="fa fa-github" aria-hidden="true"></i>
+      {{ pub.code }}
+      <span class="repo-stars" data-repo="{{ pub.code }}" title="GitHub stars (saved count)"{% if pub.stars is not defined %} hidden{% endif %}>
+        <span aria-hidden="true">★</span> <span class="star-count">{{ pub.stars }}</span><span class="sr-only"> GitHub stars</span>
+      </span>
     </a>
     {% endif %}
     {% if pub.blog %}
-    <a href="{{ pub.blog if pub.blog.startswith('http') else '/' ~ pub.blog.lstrip('/') }}">
-      <button>Blog</button>
-    </a>
+    <a href="{{ pub.blog if pub.blog.startswith('http') else '/' ~ pub.blog.lstrip('/') }}">Blog</a>
     {% endif %}
     {% if pub.paper %}
-    <a href="{{ pub.paper }}">
-      <button>PDF</button>
-    </a>
+    <a href="{{ pub.paper }}">PDF</a>
     {% endif %}
     {% if pub.poster %}
-    <a href="{{ '/' ~ pub.poster.lstrip('/') }}">
-      <button>Poster</button>
-    </a>
+    <a href="{{ '/' ~ pub.poster.lstrip('/') }}">Poster</a>
     {% endif %}
     {% if pub.site %}
-    <a href="{{ pub.site }}">
-      <button>Site</button>
-    </a>
+    <a href="{{ pub.site }}">Site</a>
     {% endif %}
     {% if pub.talk %}
-    <a href="{{ pub.talk }}">
-      <button>Talk</button>
-    </a>
+    <a href="{{ pub.talk }}">Talk</a>
     {% endif %}
     {% if pub.tweet %}
-    <a href="{{ pub.tweet }}">
-      <button>Tweet</button>
-    </a>
+    <a href="{{ pub.tweet }}">Tweet</a>
     {% endif %}
-  </span>
+  </div>
 </div>
 {% endfor %}
 <div style="height: 0.5em"></div>
 {% endfor %}
+<script>
+  document.querySelectorAll('.repo-stars').forEach(async (badge) => {
+    try {
+      const response = await fetch('https://api.github.com/repos/' + badge.dataset.repo);
+      if (!response.ok) return;
+      const { stargazers_count: stars } = await response.json();
+      if (!Number.isInteger(stars) || stars < 0) return;
+      badge.querySelector('.star-count').textContent = stars.toLocaleString('en-US');
+      badge.title = 'GitHub stars';
+      badge.hidden = false;
+    } catch {
+      // Keep the saved count when GitHub is unavailable.
+    }
+  });
+</script>
 {% endblock content %}

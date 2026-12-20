@@ -18,6 +18,7 @@
             "year": 2027,
             "paper": "https://arxiv.org/abs/2611.02026",
             "code": "Hyperwjf/ReconSpatial",
+            "stars": 6,
             "site": "https://hyperwjf.github.io/ReconSpatial/"
         }
     ],
@@ -29,7 +30,9 @@
             ],
             "note": "<u>Xuhong Huang</u> is a core contributor, responsible for data processing, real-world benchmark design, and real-robot deployment.",
             "year": 2026,
-            "paper": "https://arxiv.org/abs/2605.30280"
+            "paper": "https://arxiv.org/abs/2605.30280",
+            "code": "QwenLM/Qwen-VLA",
+            "stars": 783
         }
     ],
     "NeurIPS 2026": [
@@ -54,6 +57,8 @@
             "note": "* Equal Contribution",
             "year": 2026,
             "paper": "https://arxiv.org/abs/2605.27284",
+            "code": "xlang-ai/FineVLA",
+            "stars": 108,
             "site": "https://finevla.xlang.ai/"
         }
     ],
@@ -73,7 +78,8 @@
             "year": 2025,
             "venue": "ICCV 2025",
             "paper": "https://arxiv.org/abs/2508.09824",
-            "code": "cszn/ConverseNet"
+            "code": "cszn/ConverseNet",
+            "stars": 139
         }
     ]
 }
