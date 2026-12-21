@@ -22,6 +22,22 @@
             "site": "https://hyperwjf.github.io/ReconSpatial/"
         }
     ],
+    "arXiv 2026": [
+        {
+            "title": "BRAT: Bounded Residual-Aligned Training for Stable Multi-Pass LLM Post-Training",
+            "authors": [
+                {"name": "Xunlan Zhou"},
+                {"name": "Yuzhe Zhao"},
+                {"name": "Xuhong Huang"},
+                {"name": "Feng Chen"},
+                {"name": "Xuanlin Chen"},
+                {"name": "Lang Feng"},
+                {"name": "Bo An"}
+            ],
+            "year": 2026,
+            "paper": "https://arxiv.org/abs/2611.10873"
+        }
+    ],
     "Technical Report": [
         {
             "title": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
