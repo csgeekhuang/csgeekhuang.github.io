@@ -24,6 +24,25 @@
     ],
     "arXiv 2026": [
         {
+            "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+            "authors": [
+                {"name": "Qihang Peng"},
+                {"name": "Jiawen Qian"},
+                {"name": "Chunjiang Ge"},
+                {"name": "Yuchong Sun"},
+                {"name": "Chenye Yang"},
+                {"name": "Dian Zheng"},
+                {"name": "Xuhong Huang"},
+                {"name": "Hang Zhang"},
+                {"name": "Shuai Bai"},
+                {"name": "Que Shen"},
+                {"name": "Dayiheng Liu"},
+                {"name": "Hongsheng Li"}
+            ],
+            "year": 2026,
+            "paper": "https://arxiv.org/pdf/2612.33372v1"
+        },
+        {
             "title": "BRAT: Bounded Residual-Aligned Training for Stable Multi-Pass LLM Post-Training",
             "authors": [
                 {"name": "Xunlan Zhou"},

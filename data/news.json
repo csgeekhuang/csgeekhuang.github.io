@@ -1,6 +1,10 @@
 {
     "News": [
         {
+            "title": "Our paper on FrontierAnimation is now available on arXiv.",
+            "date": "2026-12"
+        },
+        {
             "title": "Our paper on ReconSpatial has been accepted to ICLR 2027.",
             "date": "2026-12"
         },
